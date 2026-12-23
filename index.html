@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#09030d">
+  <meta name="description" content="Play Chicken Huntin', a free retro arcade browser game. Blast flying chickens, survive escalating rounds, and fight for a public top-50 score.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="application-name" content="Chicken Huntin'">
+  <link rel="canonical" href="https://chickenhuntin.com/">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://chickenhuntin.com/web/assets/social/chicken-huntin-icon.png">
+  <link rel="apple-touch-icon" href="https://chickenhuntin.com/web/assets/social/chicken-huntin-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chicken Huntin'">
+  <meta property="og:title" content="Chicken Huntin' | Free Retro Arcade Game">
+  <meta property="og:description" content="Who wants to Duck Hunt when you can go Chicken Huntin'? Blast chickens, survive endless escalating rounds, and claim a public top-50 score.">
+  <meta property="og:url" content="https://chickenhuntin.com/">
+  <meta property="og:image" content="https://chickenhuntin.com/web/assets/social/chicken-huntin-social-whos-going.png">
+  <meta property="og:image:secure_url" content="https://chickenhuntin.com/web/assets/social/chicken-huntin-social-whos-going.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chicken Huntin' retro arcade game artwork with a face-painted hunter, flying chickens, a cornfield and a carnival tent.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chicken Huntin' | Free Retro Arcade Game">
+  <meta name="twitter:description" content="Blast chickens, survive endless escalating rounds, and fight for a public top-50 score.">
+  <meta name="twitter:image" content="https://chickenhuntin.com/web/assets/social/chicken-huntin-social-whos-going.png">
+  <meta name="twitter:image:alt" content="Chicken Huntin' retro arcade game artwork.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Chicken Huntin'",
+    "url": "https://chickenhuntin.com/",
+    "image": "https://chickenhuntin.com/web/assets/social/chicken-huntin-social.png",
+    "description": "A free retro arcade browser game where players hunt flying chickens, survive increasingly difficult rounds, and compete on a public top-50 leaderboard.",
+    "genre": ["Arcade", "Shooter"],
+    "playMode": "SinglePlayer",
+    "gamePlatform": "Web browser",
+    "operatingSystem": "Any",
+    "applicationCategory": "Game",
+    "isAccessibleForFree": true,
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+  }
+  </script>
+  <title>Chicken Huntin' | Free Retro Arcade Game</title>
+  <link rel="stylesheet" href="web/style.css?v=15">
+</head>
+<body>
+  <h1 class="sr-only">Chicken Huntin' — Free Retro Arcade Browser Game</h1>
+  <p id="game-summary" class="sr-only">Hunt flying chickens through endlessly escalating rounds and compete for a place on the public top-50 leaderboard.</p>
+  <div class="rotate-hint" aria-hidden="true"><strong>ROTATE YOUR PHONE</strong><span>Chicken huntin' works best sideways.</span></div>
+  <main class="cabinet" aria-label="Chicken Huntin' arcade game">
+    <div class="marquee" aria-hidden="true"><span>CHICKEN HUNTIN'</span><small>SLAUGHTERHOUSE EDITION</small></div>
+    <div class="screen-wrap">
+      <canvas id="game" width="768" height="720" aria-label="Game screen. Aim and click or tap flying chickens." aria-describedby="game-summary" tabindex="0"></canvas>
+      <button id="sound" class="sound" type="button" aria-label="Toggle sound">SOUND ON</button>
+      <button id="fullscreen" class="fullscreen" type="button" aria-label="Enter fullscreen">FULLSCREEN</button>
+      <button id="leaderboard" class="leaderboard" type="button" aria-label="Open high-score leaderboard">TOP 50</button>
+      <button id="pause" class="pause" type="button" aria-label="Pause game" aria-pressed="false">PAUSE</button>
+    </div>
+    <p class="instructions">AIM + CLICK/TAP &nbsp;•&nbsp; 3 SHOTS PER BIRD &nbsp;•&nbsp; 6 HITS TO ADVANCE</p>
+  </main>
+  <dialog id="leaderboard-dialog" class="score-dialog">
+    <div class="score-panel">
+      <button id="close-leaderboard" class="score-close" type="button" aria-label="Close leaderboard">×</button>
+      <h2>CHICKEN HUNTIN' TOP 50</h2>
+      <form id="score-form" hidden>
+        <p id="score-message">YOU MADE THE BOARD!</p>
+        <label for="player-name">ENTER YOUR NAME</label>
+        <div class="name-row"><input id="player-name" name="name" maxlength="16" autocomplete="nickname" required><button type="submit">SUBMIT</button></div>
+      </form>
+      <p id="leaderboard-status">LOADING SCORES...</p>
+      <ol id="score-list"></ol>
+    </div>
+  </dialog>
+  <footer class="site-footer"><a href="/privacy.html">Privacy Policy</a></footer>
+  <script src="web/game.js?v=37"></script>
+</body>
+</html>

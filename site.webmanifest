@@ -1,0 +1,19 @@
+{
+  "name": "Chicken Huntin'",
+  "short_name": "Chicken Huntin'",
+  "description": "A free retro arcade chicken-hunting browser game.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#09030d",
+  "theme_color": "#09030d",
+  "icons": [
+    {
+      "src": "/web/assets/social/chicken-huntin-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

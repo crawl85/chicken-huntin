@@ -1,0 +1,10 @@
+{
+  "name": "chicken-huntin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A standalone HTML5 arcade game inspired by classic light-gun games.",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "node --check web/game.js"
+  }
+}
